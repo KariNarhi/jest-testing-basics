@@ -11,10 +11,10 @@
   "author": "Kari Närhi",
   "license": "MIT",
   "devDependencies": {
-    "@types/jest": "^26.0.13",
-    "jest": "^26.4.2"
+    "@types/jest": "^30.0.0",
+    "jest": "^30.5.2"
   },
   "dependencies": {
-    "axios": "^0.20.0"
+    "axios": "^1.21.1"
   }
 }
